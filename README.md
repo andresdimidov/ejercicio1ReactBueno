@@ -1,4 +1,4 @@
-# React + Vite
+n# React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
@@ -27,3 +27,5 @@ Despues te saldra en consola algo similar a esto
 -> Local: (la direccion para poner en el navegador y ver el curriculum)
 
 no he descargado librerias ni nada que no se incluya en React por defecto. 
+
+![Captura de la aplicación](./public/Captura%20de%20pantalla.png)
